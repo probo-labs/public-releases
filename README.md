@@ -1,2 +1,2 @@
-# public-releases
-public repo to host the recorder-app releases
+# Probium
+public repo to host the probium application
